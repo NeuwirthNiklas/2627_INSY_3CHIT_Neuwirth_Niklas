@@ -12,3 +12,4 @@
 12. SELECT * FROM emps ORDER BY dept_id ASC, HIREDATE DESC AND JOB NOT 'PRESIDENT';
 13. SELECT * FROM emps WHERE ENAME LIKE '______';
 14. SELECT ENAME + '-' + JOB FROM emps WHERE dept_id = '30';
+15. Der Unterschied ist das bei dem zweiten eine Funktion verwendet wird, die mit 0 rechnet wenn der Mitarbeiter keine Provision bekommt (verhindert Rechenprobleme)
