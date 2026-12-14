@@ -11,7 +11,7 @@
 11. SELECT * FROM emps ORDER BY COMM;
 12. SELECT * FROM emps ORDER BY dept_id ASC, HIREDATE DESC AND JOB NOT 'PRESIDENT';
 13. SELECT * FROM emps WHERE LENGTH(ENAME) = 6;
-14. SELECT ENAME + '-' + JOB FROM emps WHERE dept_id = '30';
+14. SELECT CONCAT(ENAME, '-', JOB) AS andere_Überschrift FROM emps WHERE dept_id = '30';
 15. Der Unterschied ist das bei dem zweiten eine Funktion verwendet wird, die mit 0 rechnet wenn der Mitarbeiter keine Provision bekommt (verhindert Rechenprobleme)
 16. SELECT ENAME, SAL AS MONTHLY, SAL/22 AS DAILY, SAL/22/8 AS HOURLY FROM emps;
 17. SELECT SUM(SAL) AS SUMME FROM emps;
