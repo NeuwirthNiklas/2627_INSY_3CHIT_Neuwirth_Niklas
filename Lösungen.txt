@@ -13,3 +13,4 @@
 13. SELECT * FROM emps WHERE ENAME LIKE '______';
 14. SELECT ENAME + '-' + JOB FROM emps WHERE dept_id = '30';
 15. Der Unterschied ist das bei dem zweiten eine Funktion verwendet wird, die mit 0 rechnet wenn der Mitarbeiter keine Provision bekommt (verhindert Rechenprobleme)
+16. SELECT ENAME, SAL AS MONTHLY, SAL/22 AS DAILY, SAL/22/8 AS HOURLY FROM emps;
