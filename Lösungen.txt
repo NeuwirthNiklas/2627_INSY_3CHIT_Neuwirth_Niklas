@@ -20,3 +20,4 @@
 20. SELECT COUNT(DISTINCT JOB) from emps;
 21. Weil bei dem ersten SELECT nach den Einträgen gefragt wird und bei dem zweiten nach der Anzahl der Einträge (mit Count) gefragt wird
 22. SELECT SUM(SAL), COUNT(SAL), AVG(SAL), SUM(IFNULL(COMM,0)), COUNT(IFNULL(COMM,0)), AVG(IFNULL(COMM,0)) from emps where dept_id = 30;
+23. SELECT dept_id,  COUNT(DISTINCT JOB) AS anzahl_berufe FROM emps WHERE JOB NOT IN ('MANAGER', 'PRESIDENT') GROUP BY dept_id;
