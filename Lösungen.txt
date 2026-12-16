@@ -18,3 +18,4 @@
 18. SELECT AVG(IFNULL(COMM, 250));
 19. SELECT COUNT(SAL) AS ANZAHLGEHALT, COUNT(COMM) AS ANZAHLPROVISION FROM emps WHERE dept_id = 30; // Provision mit 0 wird also auch gezählt
 20. SELECT COUNT(DISTINCT JOB) from emps;
+21. Weil bei dem ersten SELECT nach den Einträgen gefragt wird und bei dem zweiten nach der Anzahl der Einträge (mit Count) gefragt wird
